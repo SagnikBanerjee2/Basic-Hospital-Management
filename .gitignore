@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build / exe files
+build/
+dist/
+*.exe
+*.spec
+
+# IDE temp
+.vscode/
+tempCodeRunnerFile.py
+
+# Data files (optional)
+datafile.txt
